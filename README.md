@@ -17,6 +17,8 @@ $$\frac{\sin(ax + b)}{\sin(cx + d)} = \frac{\sin(e) \cdot \sin(f)}{\sin(g) \cdot
 * **Robustness:** Employs a hybrid approach (Numpy scanning + `nsolve`) to ensure no roots are missed in the $[0, 180]$ range.
 * **Safety:** Automatically filters out "false roots" where the denominator would be zero (singularities).
 
+<img width="350" height="118" alt="image" src="https://github.com/user-attachments/assets/958c5754-7001-432f-a44c-cd61c6ad06ce" />
+
 ## 🛠 Installation
 
 Ensure you have Python 3.8+ installed. You will need `numpy` and `sympy`.
@@ -24,4 +26,4 @@ Ensure you have Python 3.8+ installed. You will need `numpy` and `sympy`.
 ```bash
 pip install numpy sympy
 
-<img width="350" height="118" alt="image" src="https://github.com/user-attachments/assets/958c5754-7001-432f-a44c-cd61c6ad06ce" />
+
